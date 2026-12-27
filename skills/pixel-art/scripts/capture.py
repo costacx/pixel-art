@@ -1,12 +1,13 @@
 """Contact sheet and video of a scene.
    python3 capture.py ../assets sheet 0.5 2 4 ...                      -> sheet.jpg (single frames too with --stills)
    python3 capture.py ../assets video [--fps 24] [--size 1080x1920]    -> video.mp4 with sound
-The folder holds index.html, scene.js, pixel.js and stage.js. Each pose is drawn once; repeated frames reuse it."""
+The folder holds index.html, scene.js, pixel.js and stage.js. Each pose is drawn once; repeated frames reuse it.
+   --page rocket.html films another page of the folder."""
 import sys, os, base64, subprocess, threading, http.server, socketserver, functools, glob, time, argparse
 import numpy as np, cv2
 from playwright.sync_api import sync_playwright
 from sound import mix
-a = argparse.ArgumentParser(); a.add_argument('folder'); a.add_argument('what', choices=['sheet', 'video']); a.add_argument('t', nargs='*', type=float); a.add_argument('--size'); a.add_argument('--fps', type=int, default=24); a.add_argument('--stills', action='store_true'); a.add_argument('--out', default='.'); a = a.parse_args()
+a = argparse.ArgumentParser(); a.add_argument('folder'); a.add_argument('what', choices=['sheet', 'video']); a.add_argument('t', nargs='*', type=float); a.add_argument('--size'); a.add_argument('--fps', type=int, default=24); a.add_argument('--stills', action='store_true'); a.add_argument('--out', default='.'); a.add_argument('--page', default='index.html'); a = a.parse_args()
 size = a.size or ('540x960' if a.what == 'sheet' else '1080x1920'); os.makedirs(a.out, exist_ok=True); o = lambda n: os.path.join(a.out, n)
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *x): pass
@@ -17,7 +18,7 @@ SHOT = "()=>{__stage.paint();return document.querySelector('canvas').toDataURL('
 with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path=ex, args=gl + ['--no-proxy-server']); w, h = map(int, size.split('x')); g = b.new_page(viewport=dict(width=w, height=h)); err = []
     g.on('pageerror', lambda e: (err.append(1), print('ERROR', str(e)[:600])))
-    g.goto(f'http://127.0.0.1:{sv.server_address[1]}/index.html?capture&size={size}'); g.wait_for_function('window.__ready', timeout=60000); g.evaluate('__stage.restart()'); dur = g.evaluate('__stage.dur')
+    g.goto(f'http://127.0.0.1:{sv.server_address[1]}/{a.page}?capture&size={size}'); g.wait_for_function('window.__ready', timeout=60000); g.evaluate('__stage.restart()'); dur = g.evaluate('__stage.dur')
     shot = lambda: cv2.imdecode(np.frombuffer(base64.b64decode(g.evaluate(SHOT).split(',')[1]), 'uint8'), 1)
     if a.what == 'sheet':
         I, now = [], 0
