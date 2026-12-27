@@ -63,6 +63,8 @@ python3 skills/pixel-art/scripts/capture.py skills/pixel-art/assets sheet   # co
 python3 skills/pixel-art/scripts/capture.py skills/pixel-art/assets video   # 1080x1920 MP4
 ```
 
+For the second example, a rocket on its way to the moon, add `--page rocket.html` to either command.
+
 To play it live, run `python3 -m http.server -d skills/pixel-art/assets` and open `http://localhost:8000`.
 
 ## Credits

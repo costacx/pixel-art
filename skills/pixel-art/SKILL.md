@@ -14,7 +14,7 @@ metadata:
 
 # Pixel Art
 
-Pixel art is drawn **on a small grid, one square at a time**. This skill gives you a 180x320 indexed-colour screen with its tools (`assets/pixel.js`), the clock and the capture hook (`assets/stage.js`) and a finished example (`assets/scene.js`).
+Pixel art is drawn **on a small grid, one square at a time**. This skill gives you a 180x320 indexed-colour screen with its tools (`assets/pixel.js`), the clock and the capture hook (`assets/stage.js`) and a finished example (`assets/scene.js`). A second one, `assets/rocket.js`, has a camera that travels: start from it for parallax, vehicles, smoke and fire.
 
 Answer, and write the lettering, in the user's language.
 

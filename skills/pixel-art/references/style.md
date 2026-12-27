@@ -24,11 +24,11 @@ Neighbouring steps have to be told apart when they touch. If two of them look th
 | Character on a simple background | 4 to 6 | 16 to 32 |
 | Full landscape | 8 to 14 | 40 to 70 |
 
-**Give each ramp one job.** The strongest colour in the scene belongs to the character, and the background stays away from it. In [`scene.js`](../assets/scene.js) the only strong orange belongs to the robot and to its gems.
+**Give each ramp one job.** The strongest colour in the scene belongs to the character, and the background stays away from it. In [`rocket.js`](../assets/rocket.js) nothing in the sky is red except things that fly.
 
 **Depth.** Far ramps are short, light and close to the colour of the sky. Near ramps are long and reach the darkest colour. The outline, `OUTLINE`, is a dark violet: pure black looks like a hole.
 
-**One long ramp can tell a story.** Make a sky of ten steps, from pale yellow at the ground to near black in space, and let the camera climb. The time of day seems to change, with no fade at all.
+**One long ramp can tell a story.** The rocket scene has a sky of ten steps, from pale yellow at the ground to near black in space. The camera climbs and the time of day seems to change, with no fade at all.
 
 **Night.** Change the palette, not the picture. Give the sky its own night colours with `swaps`, `keep` whatever gives light, and let `tint` turn the rest blue.
 
@@ -73,7 +73,7 @@ One pixel of the grid is 6 pixels in a 1080 x 1920 video. On a phone, anything u
 
 **Letters.** Sizes 4 and 5 for a title of up to seven letters, 2 for a line of text of up to fourteen. The width is `textWidth(words, size)`, and 166 is a good limit.
 
-**Rows or formulas?** Write it as rows of letters if it has a face or an odd shape. Use `body()`, or a loop with `tone()`, if it is a ball, a tube or a box.
+**Rows or formulas?** Write it as rows of letters if it has a face or an odd shape. Use `body()`, or a loop with `tone()`, if it is a ball, a tube or a box: the rocket is a tube whose width depends on the row.
 
 ## 4. Movement
 
