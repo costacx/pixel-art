@@ -24,7 +24,7 @@ Or copy `skills/pixel-art/` into your agent's skills folder. In the Claude app, 
 
 > Use the pixel-art skill. Bring in my logo with a mosaic effect that goes from huge blocks to sharp pixels, on a starry sky. 4 seconds, 1920x1080, with console sounds.
 
-More prompts, and a step-by-step guide, in the [mini manual](skills/pixel-art/MANUAL.md).
+More prompts, and a step-by-step guide, in the [mini manual](skills/pixel-art/MANUAL.md). Palettes, dithering and sprite sizes are in the [style reference](skills/pixel-art/references/style.md).
 
 ## How a scene is built
 
