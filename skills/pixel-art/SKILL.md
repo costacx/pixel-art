@@ -38,7 +38,7 @@ Answer, and write the lettering, in the user's language.
 6. **Contact sheet:** `python3 scripts/capture.py FOLDER sheet 1 3 5` takes seconds. Look at one frame at full size too: `sheet 3 --size 1080x1920 --stills`.
 7. **Video:** `python3 scripts/capture.py FOLDER video` writes `video.mp4` with sound. Watch it before delivering it.
 
-`MANUAL.md` has every tool, a worked example and ready-made prompts.
+`MANUAL.md` has every tool, a worked example and ready-made prompts. Read `references/style.md` before choosing ramps, dithering and sprite sizes, or when a picture looks like a filtered photo.
 
 ## How it moves
 
