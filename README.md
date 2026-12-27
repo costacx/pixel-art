@@ -8,6 +8,8 @@
 
 <p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
 
+The storyboard reads from left to right, top row first. Huge blocks shrink into a valley while the title drops in, letter by letter. The robot walks to the river, hops across on three stones and takes a gem on each jump. In the second row the palette changes in six hard steps, first to sunset and then to night, and stars and fireflies come out. A mosaic closes the scene and opens the signature, with the robot drawn again, bigger, on the same grid.
+
 ## Install
 
 ```bash
