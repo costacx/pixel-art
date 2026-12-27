@@ -1,0 +1,59 @@
+# Pixel Art
+
+**A pixel art animation skill for AI agents.** A true 180x320 grid, limited palettes, ordered dithering and hand-drawn sprites. All in code: no image generator, no filter, no footage.
+
+<p align="center"><img src="media/demo.webp" width="300" alt="A mosaic sharpens into a valley with purple mountains; a robot crosses the river by the stones collecting gems, and night falls"></p>
+
+<p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
+
+<p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
+
+## Install
+
+```bash
+npx skills add costacx/pixel-art
+```
+
+Or copy `skills/pixel-art/` into your agent's skills folder. In the Claude app, zip that folder and upload it as a skill.
+
+## Ask for it
+
+> Use the pixel-art skill. Make a vertical 10-second video like a 16-bit platform game: a small fox runs through an autumn forest, jumps over two logs and reaches a campfire. Then night falls and stars come out.
+
+> Use the pixel-art skill. Bring in my logo with a mosaic effect that goes from huge blocks to sharp pixels, on a starry sky. 4 seconds, 1920x1080, with console sounds.
+
+More prompts, and a step-by-step guide, in the [mini manual](skills/pixel-art/MANUAL.md).
+
+## What it does
+
+- **One real grid.** Everything is drawn at 180x320, letters included, and enlarged without smoothing.
+- **Colour ramps with ordered dithering**, as on a 16-bit console.
+- **Landscape tools:** craggy peaks, clouds, rivers, twisted trees, leaves, grass and boulders.
+- **Sprites written as text**, one letter per pixel, so an agent can draw and correct them.
+- **Night by palette change:** the whole picture turns to sunset and then to night in six steps.
+- **Mosaic transitions**, parallax and a built-in pixel font with accents.
+- **MP4 export** in any size, with simple synthesised sounds.
+
+## Frames
+
+| | | |
+|---|---|---|
+| ![The robot jumping between the stones](media/frame-1.jpg) | ![The same valley at night, with fireflies](media/frame-2.jpg) | ![The signature, with a bigger robot on the same grid](media/frame-3.jpg) |
+
+## Try it without an agent
+
+You need Python, Chrome and ffmpeg.
+
+```bash
+pip install -r skills/pixel-art/scripts/requirements.txt
+python3 skills/pixel-art/scripts/capture.py skills/pixel-art/assets sheet   # contact sheet
+python3 skills/pixel-art/scripts/capture.py skills/pixel-art/assets video   # 1080x1920 MP4
+```
+
+To play it live, run `python3 -m http.server -d skills/pixel-art/assets` and open `http://localhost:8000`.
+
+## Credits
+
+Made by Ricardo Xalma, [CostaCX](https://costacx.com). Same family: [linocut](https://github.com/costacx/linocut), [cubism](https://github.com/costacx/cubism) and [claymation](https://github.com/costacx/claymation).
+
+MIT licensed. See [NOTICE](NOTICE.md) for the CostaCX brand.
