@@ -53,6 +53,20 @@ More prompts, and a step-by-step guide, in the [mini manual](skills/pixel-art/MA
 |---|---|---|
 | ![The robot jumping between the stones](media/frame-1.jpg) | ![The same valley at night, with fireflies](media/frame-2.jpg) | ![The signature, with a bigger robot on the same grid](media/frame-3.jpg) |
 
+## Second example: Lift-off
+
+<p align="center"><img src="media/rocket.webp" width="300" alt="A pixel art rocket takes off from a desert, climbs through the clouds past a balloon and a ringed planet, and lands on the moon"></p>
+
+<p align="center"><a href="media/rocket.mp4">Watch the full video with sound</a></p>
+
+The same grid, with a camera that travels. In the valley the picture stays still and the robot crosses it; here the rocket stays near the middle and the world goes down. Each depth moves at its own speed, and the sky is one ramp of ten colours, from the desert to space. The boosters fall away, and a dither dissolve brings in the moon.
+
+| | | |
+|---|---|---|
+| ![The rocket leaving the pad in a cloud of smoke](media/rocket-frame-1.jpg) | ![The boosters coming off among the clouds](media/rocket-frame-2.jpg) | ![The rocket and an astronaut on the moon, with the signature](media/rocket-frame-3.jpg) |
+
+All ten moments are in its [storyboard](media/rocket-storyboard.jpg), and the code is in [`rocket.js`](skills/pixel-art/assets/rocket.js).
+
 ## Try it without an agent
 
 You need Python, Chrome and ffmpeg.
