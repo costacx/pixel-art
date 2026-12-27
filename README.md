@@ -24,6 +24,17 @@ Or copy `skills/pixel-art/` into your agent's skills folder. In the Claude app, 
 
 More prompts, and a step-by-step guide, in the [mini manual](skills/pixel-art/MANUAL.md).
 
+## How a scene is built
+
+<p align="center"><img src="media/build-up.jpg" width="700" alt="A mushroom house in six numbered steps, from a flat silhouette on a grid to a night scene with a lit window"></p>
+
+1. Draw the silhouette on the grid, in one colour. If it does not read now, detail will not save it.
+2. Give each material its middle colour, flat.
+3. Turn each colour into a ramp, and decide where the light comes from. Here, top left.
+4. Dither between the steps of the ramps. Skies get a lot, small things none.
+5. Add the dark outline and the clusters: planks, bricks, blades of grass, stones.
+6. Change the palette for the night. The drawing is the same; only the window and the stars keep their colours.
+
 ## What it does
 
 - **One real grid.** Everything is drawn at 180x320, letters included, and enlarged without smoothing.
